@@ -32,8 +32,8 @@ It dynamically detects active mount points, customizes your `PS1` prompt, and pr
 Clone the repository and make the installer executable:
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/wsl-remote-workspace.git](https://github.com/YOUR_USERNAME/wsl-remote-workspace.git)
-cd wsl-remote-workspace
+git clone [https://github.com/k0inwork/sshfs_autocomp.git](https://github.com/k0inwork/sshfs_autocomp.git)
+cd sshfs_autocomp
 chmod +x install_remote_workspace.sh
 
 ```
