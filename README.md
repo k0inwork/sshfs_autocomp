@@ -187,6 +187,4 @@ If commented out, uncomment `user_allow_other` or re-run `./install_remote_works
 
 MIT License. See [LICENSE](https://www.google.com/search?q=LICENSE) for details.
 
-```
 
-```v
