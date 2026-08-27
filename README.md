@@ -5,6 +5,8 @@ A lightweight, automated integration tool for WSL2 (Windows Subsystem for Linux)
 It dynamically detects active mount points (resolving physical paths across WSL symlinks), customizes your `PS1` prompt, and provides a keyboard shortcut (`Alt+R`) to execute commands directly on the remote server via SSH within your current directory context.
 
 ---
+Here is an example run
+https://asciinema.org/a/QHW2QAaEBGZTwcpp
 
 ## Key Features
 
