@@ -1,6 +1,3 @@
-Here is the complete, publication-ready `README.md` file with all technical details, setup steps, SSH multiplexing instructions, and WSL path handling:
-
-```markdown
 # WSL Universal Remote Workspace & Dynamic Mounting System
 
 A lightweight, automated integration tool for WSL2 (Windows Subsystem for Linux) and Linux environments that seamlessly mounts remote SSH server filesystems using **autofs** and **sshfs**. 
